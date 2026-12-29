@@ -1,0 +1,20 @@
+# Core Object Detection & Computer Vision
+ultralytics==8.3.234
+opencv-python==4.12.0.88
+
+# Deep Learning Backend (verified working with Python 3.13.3 on CPU)
+# Note: For machines without an NVIDIA GPU, install the CPU wheels first:
+#   pip install torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1
+torchvision==0.24.1
+
+# Web App UI, Arrays, Images & Analytics
+streamlit==1.58.0
+# Pin Starlette to match Streamlit 1.58's GZipMiddleware; newer Starlette 1.11+
+# breaks binary responses (images/media) with "Expected http.response.start".
+starlette==1.2.1
+numpy==2.2.6
+pillow==12.0.0
+pandas==3.0.3
+plotly==6.8.0
+PyYAML==6.0.3
